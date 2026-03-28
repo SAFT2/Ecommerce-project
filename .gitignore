@@ -1,0 +1,14 @@
+# Dependency folders
+**/node_modules/
+
+# Environment files
+.env
+**/.env
+
+# Local MongoDB data and logs (keep outside git)
+.mongodb-data/
+.mongodb-data-27018/
+.mongodb-logs/
+
+# Build outputs
+client/dist/
